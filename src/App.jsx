@@ -1,25 +1,25 @@
-import { useState } from 'react'
-import Navbar from './Components/Navbar'
-import {BrowserRouter, Routes , Route} from 'react-router-dom'
-import Home from './Pages/Home'
-import About from './Pages/About'
-import Menu from './Pages/Menu'
+import { useState } from "react";
+import Navbar from "./Components/Navbar";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Foodlist from "./Pages/FoodDisplay";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
       <BrowserRouter>
-        <Navbar/>
+        <Navbar />
         <Routes>
-          <Route path='/' element={<Home/>} />
-          <Route path='/about' element={<About/>} />
-          <Route path='/menu' element={<Menu/>} />
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/menu" element={<Foodlist catagory="All" />} />
         </Routes>
       </BrowserRouter>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

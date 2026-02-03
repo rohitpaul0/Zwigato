@@ -8,7 +8,6 @@ import Menu6 from "./menu_6.png";
 import Menu7 from "./menu_7.png";
 import Menu8 from "./menu_8.png";
 
-
 import Food1 from "./food_1.png";
 import Food2 from "./food_2.png";
 import Food3 from "./food_3.png";
@@ -43,43 +42,42 @@ import Food31 from "./food_31.png";
 import Food32 from "./food_32.png";
 
 import Rating from "./rating_starts.png";
-import AddGreen from "./add_icon_green.png"
-import AddWhite from "./add_icon_white.png"
-import Remove from "./remove_icon_red.png"
-
+import AddGreen from "./add_icon_green.png";
+import AddWhite from "./add_icon_white.png";
+import Remove from "./remove_icon_red.png";
 
 const Menu_list = [
   {
     MenuImage: Menu1,
-    MenuName: "Burger",
+    MenuName: "Salad",
   },
   {
     MenuImage: Menu2,
-    MenuName: "Pizza",
+    MenuName: "Rolls",
   },
   {
     MenuImage: Menu3,
-    MenuName: "Pasta",
+    MenuName: "Deserts",
   },
   {
     MenuImage: Menu4,
-    MenuName: "Noodles",
+    MenuName: "Sandwich",
   },
   {
     MenuImage: Menu5,
-    MenuName: "Drinks",
+    MenuName: "Cake",
   },
   {
     MenuImage: Menu6,
-    MenuName: "Desserts",
+    MenuName: "Pure Veg",
   },
   {
     MenuImage: Menu7,
-    MenuName: "Snacks",
+    MenuName: "Pasta",
   },
   {
     MenuImage: Menu8,
-    MenuName: "Sides",
+    MenuName: "Noodles",
   },
 ];
 
@@ -121,5 +119,5 @@ export {
   Rating,
   AddGreen,
   AddWhite,
-  Remove
+  Remove,
 };
