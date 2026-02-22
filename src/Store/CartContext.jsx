@@ -4,9 +4,9 @@ export const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
   const [cartItems, setCartItems] = useState({});
-  useEffect(() => {
-    console.log(cartItems);
-  });
+  // useEffect(() => {
+  //   console.log(cartItems);
+  // });
 
   const addtoCart = (itemId) => {
     if (!cartItems[itemId]) {
